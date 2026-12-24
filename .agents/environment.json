@@ -1,0 +1,3 @@
+{
+  "install": "if ! pkg-config --exists re2 || ! command -v psql >/dev/null 2>&1; then sudo DEBIAN_FRONTEND=noninteractive apt-get update && sudo DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends build-essential pkg-config libre2-dev postgresql-client; fi && rustup show active-toolchain >/dev/null && cargo fetch --locked"
+}
